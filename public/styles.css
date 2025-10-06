@@ -1,0 +1,142 @@
+body {
+  font-family: 'Georgia', serif; /* Newspaper-like font */
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border: 2px solid #000; /* Border for main container */
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-family: 'Times New Roman', serif;
+  color: #d32f2f; /* Red accent for headlines */
+  border-bottom: 3px solid #d32f2f;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #333;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b71c1c;
+}
+
+.error {
+  color: red;
+}
+
+.category-section {
+  margin-bottom: 40px;
+  padding: 20px;
+  border: 1px solid #ccc; /* Borders for sections */
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.blog-post {
+  border: 1px solid #000; /* Borders for blog posts */
+  padding: 15px;
+  background-color: #fefefe;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s; /* Dynamic hover effect */
+}
+
+.blog-post:hover {
+  transform: scale(1.02);
+}
+
+.blog-title {
+  font-family: 'Times New Roman', serif;
+  color: #d32f2f;
+  margin-top: 0;
+}
+
+.blog-content {
+  font-size: 16px;
+}
+
+.blog-image {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+  margin: 10px 0;
+}
+
+.image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gallery-img {
+  width: 200px;
+  height: auto;
+  border: 2px solid #000; /* Borders for images */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.back-btn:hover {
+  background: #000;
+}

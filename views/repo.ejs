@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repo: <%= owner %>/<%= repo %> - Repo Blogger</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Repo: <a href="<%= repoUrl %>" target="_blank"><%= owner %>/<%= repo %></a></h1>
+    <p>Contents arranged beautifully like a newspaper:</p>
+
+    <% Object.keys(categories).forEach(category => { %>
+      <% if (categories[category].length > 0) { %>
+        <section class="category-section">
+          <h2><%= category %></h2>
+          <% if (category === 'Documentation') { %>
+            <div class="blog-grid">
+              <% categories[category].forEach(item => { %>
+                <article class="blog-post">
+                  <h3 class="blog-title"><%= item.title %></h3>
+                  <div class="blog-content"><%- item.html %></div>
+                </article>
+              <% }); %>
+            </div>
+          <% } else if (category === 'Images') { %>
+            <div class="image-gallery">
+              <% categories[category].forEach(item => { %>
+                <img src="<%= item.src %>" alt="<%= item.path %>" class="gallery-img">
+              <% }); %>
+            </div>
+          <% } else { %>
+            <ul>
+              <% categories[category].forEach(item => { %>
+                <li>
+                  <a href="https://github.com/<%= owner %>/<%= repo %>/blob/main/<%= item.path %>" target="_blank">
+                    <%= item.path %>
+                  </a>
+                </li>
+              <% }); %>
+            </ul>
+          <% } %>
+        </section>
+      <% } %>
+    <% }); %>
+
+    <a href="/" class="back-btn">Back to Home</a>
+  </div>
+  <script src="/script.js"></script>
+</body>
+</html>
